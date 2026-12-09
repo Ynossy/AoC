@@ -33,41 +33,8 @@ coords = follow_instruction("SHOVEL")
 print(f"Part 1: {coords[0]},{coords[1]}") # 17140,14715
 #%%
 
-# Note: this does not terminate due to VRF being special
+# Note: Theres no easy way for Part2
+#       Just solve the system of equations somehow
 
-# known_instructions = {}
-# def find_instruction(location):
-#     print(f"find: {location}")
-#     if location in known_instructions:
-#         return known_instructions[location]
-#     for a in instructions:
-#         if instructions[a].find(location):
-#             break
-#     instruction = instructions[a]
-
-#     xa, ya = follow_instruction(a)
-
-#     if instruction.startswith("is between"):
-#         c1,c2 = instruction.removeprefix("is between ").split(" and ")
-#         if c1 == location:
-#             xb,yb = follow_instruction(c2)
-#         elif c2 == location:
-#             xb,yb = follow_instruction(c1)
-#         else:
-#             print(f"invalid search: {location} --> {instruction}")
-#             known_instructions[location] = (xa + (xa - xb), ya + (ya - yb))
-#         return known_instructions[location]
-#     elif instruction.startswith("is"):
-#         d,c2 = instruction.removeprefix("is ").split(" from ")
-#         dx, dy = d.split(",")
-#         if c2 != location:
-#             print(f"invalid search: {location} --> {instruction}")
-#         known_instructions[location] =  (xa - int(dx), ya - int(dy))
-#         return known_instructions[location]
-
-#     else:
-#         print(f"Instruction unclear: {instruction}")
-    
-
-# coords = follow_instruction("X")
+            
 # %%
